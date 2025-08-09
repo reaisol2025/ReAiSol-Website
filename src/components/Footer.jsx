@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mail, Phone, MapPin, Linkedin, Twitter, Facebook, Instagram,Brain } from 'lucide-react';
+import { Mail, Phone, MapPin, Linkedin, Twitter, Facebook, Instagram,Brain, Youtube } from 'lucide-react';
 
 const Footer = () => {
   return (
@@ -10,9 +10,7 @@ const Footer = () => {
           {/* Company Info - Left Column */}
           <div className="lg:col-span-1 pr-4">
             <div className="flex items-center mb-5">
-              <div className="w-8 h-8 bg-blue-500 rounded-md flex items-center justify-center mr-3">
-               <Brain size={30} />
-              </div>
+              
               <h3 className="text-xl font-bold">
             <span className='font-extrabold' >ReAiSol</span></h3>
             </div>
@@ -26,10 +24,10 @@ const Footer = () => {
               <a href="#" className="w-8 h-8 bg-slate-800 rounded-md flex items-center justify-center hover:bg-slate-700 transition-colors duration-200">
                 <Twitter className="w-4 h-4 text-gray-300" />
               </a>
-              <a href="#" className="w-8 h-8 bg-slate-800 rounded-md flex items-center justify-center hover:bg-slate-700 transition-colors duration-200">
-                <Facebook className="w-4 h-4 text-gray-300" />
+              <a href="https://www.youtube.com/@Curiouskalyan" className="w-8 h-8 bg-slate-800 rounded-md flex items-center justify-center hover:bg-slate-700 transition-colors duration-200">
+                <Youtube className="w-4 h-4 text-gray-300" />
               </a>
-              <a href="#" className="w-8 h-8 bg-slate-800 rounded-md flex items-center justify-center hover:bg-slate-700 transition-colors duration-200">
+              <a href="https://www.instagram.com/reaisol?igsh=d3hoNWJrdGd4MHp2" className="w-8 h-8 bg-slate-800 rounded-md flex items-center justify-center hover:bg-slate-700 transition-colors duration-200">
                 <Instagram className="w-4 h-4 text-gray-300" />
               </a>
             </div>
@@ -40,27 +38,23 @@ const Footer = () => {
             <h4 className="text-base font-semibold mb-5 text-white">Quick Links</h4>
             <ul className="space-y-3">
               <li>
-                <a href="#" className="text-gray-300 text-sm hover:text-white transition-colors duration-200 block">
+                <a href="/service" className="text-gray-300 text-sm hover:text-white transition-colors duration-200 block">
                   Services
                 </a>
               </li>
               <li>
-                <a href="#" className="text-gray-300 text-sm hover:text-white transition-colors duration-200 block">
+                <a href="/portfolio" className="text-gray-300 text-sm hover:text-white transition-colors duration-200 block">
                   Portfolio
                 </a>
               </li>
               <li>
-                <a href="#" className="text-gray-300 text-sm hover:text-white transition-colors duration-200 block">
+                <a href="/about" className="text-gray-300 text-sm hover:text-white transition-colors duration-200 block">
                   About Us
                 </a>
               </li>
+              
               <li>
-                <a href="#" className="text-gray-300 text-sm hover:text-white transition-colors duration-200 block">
-                  Careers
-                </a>
-              </li>
-              <li>
-                <a href="#" className="text-gray-300 text-sm hover:text-white transition-colors duration-200 block">
+                <a href="/contact" className="text-gray-300 text-sm hover:text-white transition-colors duration-200 block">
                   Contact
                 </a>
               </li>
@@ -76,26 +70,20 @@ const Footer = () => {
                   <MapPin className="w-4 h-4 text-blue-500" />
                 </div>
                 <div className="text-gray-300 text-sm">
-                  <div>123 AI Boulevard,</div>
-                  <div>Tech City</div>
+                  <p>Building-6, Sumukha Layout,<br />
+                     Electronic City Phase-2, Bengaluru,<br />
+                      Karnataka, 560015.</p>
                 </div>
               </div>
               <div className="flex items-center">
                 <div className="w-4 h-4 mr-3 flex-shrink-0">
                   <Mail className="w-4 h-4 text-blue-500" />
                 </div>
-                <a href="mailto:info@reaisol.com" className="text-gray-300 text-sm hover:text-white transition-colors duration-200">
-                  info@reaisol.com
+                <a href="#" className="text-gray-300 text-sm hover:text-white transition-colors duration-200">
+                  hello.reaisol@gmail.com
                 </a>
               </div>
-              <div className="flex items-center">
-                <div className="w-4 h-4 mr-3 flex-shrink-0">
-                  <Phone className="w-4 h-4 text-blue-500" />
-                </div>
-                <a href="tel:+15551234567" className="text-gray-300 text-sm hover:text-white transition-colors duration-200">
-                  +1 (555) 123-4567
-                </a>
-              </div>
+             
             </div>
           </div>
 
